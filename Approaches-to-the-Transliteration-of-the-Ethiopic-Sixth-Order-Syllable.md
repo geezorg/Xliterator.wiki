@@ -12,7 +12,8 @@ Transliteration software rarely, if ever, has any encoded awareness of phonology
 
  * **Initial Rule:** A sixth-order letter at the start of a word _**will**_ be voiced.
  * **Medial Rule 1:** A sixth-order letter in a medial position _**may**_ be voiced.
- * **Medial Rule 2:** A sixth-order letter in a medial position, that is geminated, _**will**_ be voiced.
+ * **Medial Rule 2:** A sixth-order letter in a medial position, followed by the _**same**_ sixth-order letter, _**will**_ be voiced.
+ * **Medial Rule 3:** A sixth-order letter in a medial position, that is geminated, _**will**_ be voiced.
  * **Terminal Rule:** A sixth-order letter at the end of a word _**will not**_ be voiced.
 
 **Examples:**
