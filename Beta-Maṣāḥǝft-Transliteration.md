@@ -20,9 +20,11 @@ The transliteration system of the Beta Maṣāḥǝft project is defined in the 
 | ḫ | ኀ &nbsp;  ḫa | ኁ  &nbsp; ḫu | ኂ  &nbsp; ḫi  | ኃ  &nbsp; ḫā  | ኄ  &nbsp; ḫe   | ኅ  &nbsp; ḫǝ  | ኆ  &nbsp; ḫo |  ኋ &nbsp; ḫʷā |
 | n | ነ &nbsp;  na | ኑ  &nbsp; nu | ኒ  &nbsp; ni  | ና  &nbsp; nā  | ኔ  &nbsp; ne   | ን  &nbsp; nǝ  | ኖ  &nbsp; no |  ኗ &nbsp; nʷā |
 | ñ | ኘ &nbsp;  ña | ኙ  &nbsp; ñu | ኚ  &nbsp; ñi  | ኛ  &nbsp; ñā  | ኜ  &nbsp; ñe   | ኝ  &nbsp; ñǝ  | ኞ  &nbsp; ño |  ኟ &nbsp; ñʷā |
+| ʾ | አ &nbsp;  ʾa | ኡ  &nbsp; ʾu | ኢ  &nbsp; ʾi  | ኣ  &nbsp; ʾā  | ኤ  &nbsp; ʾe   | እ  &nbsp; ʾǝ  | ኦ  &nbsp; ʾo |   |
 | k | ከ &nbsp;  ka | ኩ  &nbsp; ku | ኩ  &nbsp; ki  | ካ  &nbsp; kā  |ኬ  &nbsp; ke   | ክ  &nbsp; kǝ  | ኮ  &nbsp; ko |  ኳ &nbsp; kʷā |
 | ḵ | ኸ &nbsp;  ḵa | ኹ  &nbsp; ḵu | ኺ  &nbsp; ḵi  | ኻ  &nbsp; ḵā  | ኼ  &nbsp; ḵe   | ኽ  &nbsp; ḵǝ  | ኾ  &nbsp; ḵo |  ዃ &nbsp; ḵʷā |
 | w | ወ &nbsp;  wa | ዉ  &nbsp; wu | ዊ  &nbsp; wi  | ዋ  &nbsp; wā  | ዌ  &nbsp; we   | ው  &nbsp; wǝ  | ዎ  &nbsp; wo |  |
+| ʿ | ዐ &nbsp;  ʾa | ዑ  &nbsp; ʾu | ዒ  &nbsp; ʾi  | ዓ  &nbsp; ʾā  | ዔ  &nbsp; ʾe   | ዕ  &nbsp; ʾǝ  | ዖ  &nbsp; ʾo |   |
 | z | ዘ &nbsp;  za | ዙ  &nbsp; zu | ዚ  &nbsp; zi  | ዛ  &nbsp; zā  | ዜ  &nbsp; ze   | ዝ  &nbsp; zǝ  | ዞ  &nbsp; zo | ዟ &nbsp; zʷā |
 | ž | ዠ &nbsp;  ža | ዡ  &nbsp; žu | ዢ  &nbsp; ži  | ዣ  &nbsp; žā  | ዤ  &nbsp; že   | ዥ  &nbsp; žǝ  | ዦ  &nbsp; žo | ዧ &nbsp; žʷā |
 | y | የ &nbsp;  ya | ዩ  &nbsp; yu | ዪ  &nbsp; yi  | ያ  &nbsp; yā  | ዬ  &nbsp; ye   | ይ  &nbsp; yǝ  | ዮ  &nbsp; yo |  |
