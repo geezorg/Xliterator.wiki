@@ -16,23 +16,23 @@ The transliteration system of the Beta Maṣāḥǝft project is defined in the 
 | v | ቨ &nbsp;  va | ቩ  &nbsp; vu | ቪ  &nbsp; vi  | ቫ  &nbsp; vā  | ቬ  &nbsp; ve   | ቭ  &nbsp; vǝ  | ቮ  &nbsp; vo |  ቯ &nbsp; vʷa |
 | t | ተ &nbsp;  ta | ቱ  &nbsp; tu | ቲ  &nbsp; ti  | ታ  &nbsp; tā  | ቴ  &nbsp; te   | ት  &nbsp; tǝ  | ቶ  &nbsp; to |  ቷ &nbsp; tʷa |
 | č | ቸ &nbsp;  ča | ቸ  &nbsp; ču | ቺ  &nbsp; či  | ቻ  &nbsp; čā  | ቼ  &nbsp; če   | ች  &nbsp; čǝ  | ቾ  &nbsp; čo |  ቿ &nbsp; čʷa |
-| ḫ | ኀ &nbsp;  ḫa | ሁ  &nbsp; ḫu | ሂ  &nbsp; ḫi  | ሃ  &nbsp; ḫā  |ሄ  &nbsp; ḫe   | ህ  &nbsp; ḫǝ  | ሆ  &nbsp; ḫo |  ሏ &nbsp; ḫʷa |
-| n | ነ &nbsp;  na | ሁ  &nbsp; nu | ሂ  &nbsp; ni  | ሃ  &nbsp; nā  |ሄ  &nbsp; ne   | ህ  &nbsp; nǝ  | ሆ  &nbsp; no |  ሏ &nbsp; nʷa |
-| ñ | ኘ &nbsp;  ña | ሁ  &nbsp; ñu | ሂ  &nbsp; ñi  | ሃ  &nbsp; ñā  |ሄ  &nbsp; ñe   | ህ  &nbsp; ñǝ  | ሆ  &nbsp; ño |  ሏ &nbsp; ñʷa |
-| k | ከ &nbsp;  ka | ሁ  &nbsp; ku | ሂ  &nbsp; ki  | ሃ  &nbsp; kā  |ሄ  &nbsp; ke   | ህ  &nbsp; kǝ  | ሆ  &nbsp; ko |  ሏ &nbsp; kʷa |
-| ḵ | ኸ &nbsp;  ḵa | ሁ  &nbsp; ḵu | ሂ  &nbsp; ḵi  | ሃ  &nbsp; ḵā  |ሄ  &nbsp; ḵe   | ህ  &nbsp; ḵǝ  | ሆ  &nbsp; ḵo |  ሏ &nbsp; ḵʷa |
-| w | ወ &nbsp;  wa | ሁ  &nbsp; wu | ሂ  &nbsp; wi  | ሃ  &nbsp; wā  |ሄ  &nbsp; we   | ህ  &nbsp; wǝ  | ሆ  &nbsp; wo |  ሏ &nbsp; wʷa |
-| z | ዘ &nbsp;  za | ሁ  &nbsp; zu | ሂ  &nbsp; zi  | ሃ  &nbsp; zā  |ሄ  &nbsp; ze   | ህ  &nbsp; zǝ  | ሆ  &nbsp; zo |  ሏ &nbsp; zʷa |
-| ž | ዠ &nbsp;  ža | ሁ  &nbsp; žu | ሂ  &nbsp; ži  | ሃ  &nbsp; žā  |ሄ  &nbsp; že   | ህ  &nbsp; žǝ  | ሆ  &nbsp; žo |  ሏ &nbsp; žʷa |
-| y | የ &nbsp;  ya | ሁ  &nbsp; yu | ሂ  &nbsp; yi  | ሃ  &nbsp; yā  |ሄ  &nbsp; ye   | ህ  &nbsp; yǝ  | ሆ  &nbsp; yo |  ሏ &nbsp; yʷa |
-| d | ደ &nbsp;  da | ሁ  &nbsp; du | ሂ  &nbsp; di  | ሃ  &nbsp; dā  |ሄ  &nbsp; de   | ህ  &nbsp; dǝ  | ሆ  &nbsp; do |  ሏ &nbsp; dʷa |
-| ǧ | ጀ &nbsp;  ǧa | ሁ  &nbsp; ǧu | ሂ  &nbsp; ǧi  | ሃ  &nbsp; ǧā  |ሄ  &nbsp; ǧe   | ህ  &nbsp; ǧǝ  | ሆ  &nbsp; ǧo |  ሏ &nbsp; ǧʷa |
-| g | ገ &nbsp;  ga | ሁ  &nbsp; gu | ሂ  &nbsp; gi  | ሃ  &nbsp; gā  |ሄ  &nbsp; ge   | ህ  &nbsp; gǝ  | ሆ  &nbsp; go |  ሏ &nbsp; gʷa |
-| ŋ | ጘ &nbsp;  ŋa | ሁ  &nbsp; ŋu | ሂ  &nbsp; ŋi  | ሃ  &nbsp; ŋā  |ሄ  &nbsp; ŋe   | ህ  &nbsp; ŋǝ  | ሆ  &nbsp; ŋo |  ሏ &nbsp; ŋʷa |
-| ṭ | ጠ &nbsp;  ṭa | ሁ  &nbsp; ṭu | ሂ  &nbsp; ṭi  | ሃ  &nbsp; ṭā  |ሄ  &nbsp; ṭe   | ህ  &nbsp; ṭǝ  | ሆ  &nbsp; ṭo |  ሏ &nbsp; ṭʷa |
-| č̣ | ጨ &nbsp;  č̣a | ሁ  &nbsp; č̣u | ሂ  &nbsp; č̣i  | ሃ  &nbsp; č̣ā  |ሄ  &nbsp; č̣e   | ህ  &nbsp; č̣ǝ  | ሆ  &nbsp; č̣o |  ሏ &nbsp; č̣ʷa |
-| ṗ | ጰ &nbsp;  ṗa | ሁ  &nbsp; ṗu | ሂ  &nbsp; ṗi  | ሃ  &nbsp; ṗā  |ሄ  &nbsp; ṗe   | ህ  &nbsp; ṗǝ  | ሆ  &nbsp; ṗo |  ሏ &nbsp; ṗʷa |
-| ṣ | ጸ &nbsp;  ṣa | ሁ  &nbsp; ṣu | ሂ  &nbsp; ṣi  | ሃ  &nbsp; ṣā  |ሄ  &nbsp; ṣe   | ህ  &nbsp; ṣǝ  | ሆ  &nbsp; ṣo |  ሏ &nbsp; ṣʷa |
-| ḍ | ፀ &nbsp;  ḍa | ሁ  &nbsp; ḍu | ሂ  &nbsp; ḍi  | ሃ  &nbsp; ḍā  |ሄ  &nbsp; ḍe   | ህ  &nbsp; ḍǝ  | ሆ  &nbsp; ḍo |  ሏ &nbsp; ḍʷa |
-| f | ፈ &nbsp;  fa | ሁ  &nbsp; fu | ሂ  &nbsp; fi  | ሃ  &nbsp; fā  |ሄ  &nbsp; fe   | ህ  &nbsp; fǝ  | ሆ  &nbsp; fo |  ሏ &nbsp; fʷa |
-| p | ፐ &nbsp;  pa | ሁ  &nbsp; pu | ሂ  &nbsp; pi  | ሃ  &nbsp; pā  |ሄ  &nbsp; pe   | ህ  &nbsp; pǝ  | ሆ  &nbsp; po |  ሏ &nbsp; pʷa |
+| ḫ | ኀ &nbsp;  ḫa | ኁ  &nbsp; ḫu | ኂ  &nbsp; ḫi  | ኃ  &nbsp; ḫā  | ኄ  &nbsp; ḫe   | ኅ  &nbsp; ḫǝ  | ኆ  &nbsp; ḫo |  ኋ &nbsp; ḫʷa |
+| n | ነ &nbsp;  na | ኑ  &nbsp; nu | ኒ  &nbsp; ni  | ና  &nbsp; nā  | ኔ  &nbsp; ne   | ን  &nbsp; nǝ  | ኖ  &nbsp; no |  ኗ &nbsp; nʷa |
+| ñ | ኘ &nbsp;  ña | ኙ  &nbsp; ñu | ኚ  &nbsp; ñi  | ኛ  &nbsp; ñā  | ኜ  &nbsp; ñe   | ኝ  &nbsp; ñǝ  | ኞ  &nbsp; ño |  ኟ &nbsp; ñʷa |
+| k | ከ &nbsp;  ka | ኩ  &nbsp; ku | ኩ  &nbsp; ki  | ካ  &nbsp; kā  |ኬ  &nbsp; ke   | ክ  &nbsp; kǝ  | ኮ  &nbsp; ko |  ኳ &nbsp; kʷa |
+| ḵ | ኸ &nbsp;  ḵa | ኹ  &nbsp; ḵu | ኺ  &nbsp; ḵi  | ኻ  &nbsp; ḵā  | ኼ  &nbsp; ḵe   | ኽ  &nbsp; ḵǝ  | ኾ  &nbsp; ḵo |  ዃ &nbsp; ḵʷa |
+| w | ወ &nbsp;  wa | ዉ  &nbsp; wu | ዊ  &nbsp; wi  | ዋ  &nbsp; wā  | ዌ  &nbsp; we   | ው  &nbsp; wǝ  | ዎ  &nbsp; wo |  |
+| z | ዘ &nbsp;  za | ዙ  &nbsp; zu | ዚ  &nbsp; zi  | ዛ  &nbsp; zā  | ዜ  &nbsp; ze   | ዝ  &nbsp; zǝ  | ዞ  &nbsp; zo | ዟ &nbsp; zʷa |
+| ž | ዠ &nbsp;  ža | ዡ  &nbsp; žu | ዢ  &nbsp; ži  | ዣ  &nbsp; žā  | ዤ  &nbsp; že   | ዥ  &nbsp; žǝ  | ዦ  &nbsp; žo | ዧ &nbsp; žʷa |
+| y | የ &nbsp;  ya | ዩ  &nbsp; yu | ዪ  &nbsp; yi  | ያ  &nbsp; yā  | ዬ  &nbsp; ye   | ይ  &nbsp; yǝ  | ዮ  &nbsp; yo |  |
+| d | ደ &nbsp;  da | ዱ  &nbsp; du | ዲ  &nbsp; di  | ዳ  &nbsp; dā  | ዴ  &nbsp; de   | ድ  &nbsp; dǝ  | ዶ  &nbsp; do |  ዷ &nbsp; dʷa |
+| ǧ | ጀ &nbsp;  ǧa | ጁ  &nbsp; ǧu | ጂ  &nbsp; ǧi  | ጃ  &nbsp; ǧā  | ጄ  &nbsp; ǧe   | ጅ  &nbsp; ǧǝ  | ጆ  &nbsp; ǧo |  ጇ &nbsp; ǧʷa |
+| g | ገ &nbsp;  ga | ጉ  &nbsp; gu | ጊ  &nbsp; gi  | ጋ  &nbsp; gā  | ጌ  &nbsp; ge   | ግ  &nbsp; gǝ  | ጎ  &nbsp; go |  ጓ &nbsp; gʷa |
+| ŋ | ጘ &nbsp;  ŋa |   &nbsp; ŋu | ጊ  &nbsp; ŋi  | ሃ  &nbsp; ŋā  | ሄ  &nbsp; ŋe   | ህ  &nbsp; ŋǝ  | ሆ  &nbsp; ŋo |   &nbsp; ŋʷa |
+| ṭ | ጠ &nbsp;  ṭa | ጡ  &nbsp; ṭu | ጢ  &nbsp; ṭi  | ጣ  &nbsp; ṭā  | ጤ  &nbsp; ṭe   | ጥ  &nbsp; ṭǝ  | ጦ  &nbsp; ṭo |  ጧ &nbsp; ṭʷa |
+| č̣ | ጨ &nbsp;  č̣a | ጩ  &nbsp; č̣u | ጪ  &nbsp; č̣i  | ጫ  &nbsp; č̣ā  | ጬ  &nbsp; č̣e   | ጭ  &nbsp; č̣ǝ  | ጮ  &nbsp; č̣o |  ጯ &nbsp; č̣ʷa |
+| ṗ | ጰ &nbsp;  ṗa | ጱ  &nbsp; ṗu | ጲ  &nbsp; ṗi  | ጳ  &nbsp; ṗā  | ጴ  &nbsp; ṗe   | ጵ  &nbsp; ṗǝ  | ጶ  &nbsp; ṗo |  ጷ &nbsp; ṗʷa |
+| ṣ | ጸ &nbsp;  ṣa | ጹ  &nbsp; ṣu | ጺ  &nbsp; ṣi  | ጻ  &nbsp; ṣā  | ጼ  &nbsp; ṣe   | ጽ  &nbsp; ṣǝ  | ጾ  &nbsp; ṣo |  ጿ &nbsp; ṣʷa |
+| ḍ | ፀ &nbsp;  ḍa | ፁ  &nbsp; ḍu | ፂ  &nbsp; ḍi  | ፃ  &nbsp; ḍā  | ፄ  &nbsp; ḍe   | ፅ  &nbsp; ḍǝ  | ፆ  &nbsp; ḍo |   |
+| f | ፈ &nbsp;  fa | ፉ  &nbsp; fu | ፊ  &nbsp; fi  | ፋ  &nbsp; fā  | ፌ  &nbsp; fe   | ፍ  &nbsp; fǝ  | ፎ  &nbsp; fo |  ፏ &nbsp; fʷa |
+| p | ፐ &nbsp;  pa | ፑ  &nbsp; pu | ፒ  &nbsp; pi  | ፓ  &nbsp; pā  | ፐ  &nbsp; pe   | ፕ  &nbsp; pǝ  | ፖ  &nbsp; po |  ፗ &nbsp; pʷa |
